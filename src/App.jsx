@@ -1,4 +1,3 @@
-
 import React, { useState } from 'react';
 import Navbar from './components/Navbar.jsx';
 import Hero from './components/Hero.jsx';
@@ -26,7 +25,6 @@ const skills = [
 
 function App() {
   const [menuOpen, setMenuOpen] = useState(false);
-
   const aboutImage = `${import.meta.env.BASE_URL}assets/images/t001-nova/t001-nova-about-team.webp`;
 
   return (
