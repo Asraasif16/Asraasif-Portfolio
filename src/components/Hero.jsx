@@ -1,9 +1,6 @@
-
 import React from 'react';
 
 export default function Hero() {
-  const heroImage = `${import.meta.env.BASE_URL}assets/images/t001-nova/t001-nova-hero-girl.webp.png`;
-
   return (
     <section className="hero">
       <div className="hero-copy">
@@ -49,7 +46,7 @@ export default function Hero() {
 
       <div className="hero-visual">
         <img
-          src={heroImage}
+          src="/assets/images/t001-nova/t001-nova-hero-girl.webp.png"
           alt="Asra Asif - Full Stack Developer"
         />
 

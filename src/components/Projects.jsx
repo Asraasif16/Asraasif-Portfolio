@@ -5,7 +5,7 @@ const projects = [
   {
     name: 'Nexus — Service Marketing System',
     stack: 'ASP.NET Core · Angular · SQL Server',
-    image: `${import.meta.env.BASE_URL}assets/images/t001-nova/t001-nova-project-laptop.webp`,
+    image: '/assets/images/t001-nova/t001-nova-project-laptop.webp',
     description:
       'A service marketing management system with role-based modules, an Angular frontend and an ASP.NET Core backend.',
     github: '',
@@ -14,16 +14,16 @@ const projects = [
   {
     name: 'SalesBuddy — AI Sales Assistant',
     stack: 'React · Node.js · Express · Groq AI',
-    image: `${import.meta.env.BASE_URL}assets/images/t001-nova/t001-nova-project-building.webp`,
+    image: '/assets/images/t001-nova/t001-nova-project-building.webp',
     description:
       'An AI-powered sales assistant for managing leads, tracking sales activities and generating WhatsApp messages.',
     github: '',
-    live: '',
+    live: 'https://harmonious-selkie-7f16b4.netlify.app/',
   },
   {
     name: 'Fan Hub Plus',
     stack: 'React · Laravel · MySQL',
-    image: `${import.meta.env.BASE_URL}assets/images/t001-nova/t001-nova-about-team.webp`,
+    image: '/assets/images/t001-nova/t001-nova-about-team.webp',
     description:
       'A fan community platform featuring favorites, bookmarks, events, user dashboards and administration features.',
     github: '',
@@ -37,7 +37,6 @@ export default function Projects() {
       <div className="section-heading project-heading">
         <div>
           <p className="eyebrow">SELECTED WORK</p>
-
           <h2>
             Projects I've <span>worked on</span>
           </h2>
@@ -52,11 +51,7 @@ export default function Projects() {
         {projects.map((project) => (
           <article className="project-card" key={project.name}>
             <div className="project-image">
-              <img
-                src={project.image}
-                alt={project.name}
-                loading="lazy"
-              />
+              <img src={project.image} alt={project.name} />
             </div>
 
             <div className="project-info">
